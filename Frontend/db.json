@@ -1,0 +1,34 @@
+{
+  "history": [
+    {
+      "operation": "COMPARE",
+      "expression": "5 Feet  compare  60 Inch",
+      "result": "EQUAL ✓",
+      "createdAt": "2026-04-03T06:01:40.635Z",
+      "id": "ceVwW5s0jOE"
+    },
+    {
+      "operation": "COMPARE",
+      "expression": "0 Feet  compare  0 Feet",
+      "result": "EQUAL ✓",
+      "createdAt": "2026-04-03T06:01:48.857Z",
+      "id": "VtUHe2perc4"
+    },
+    {
+      "operation": "CONVERT",
+      "expression": "40 Kilogram → Pound",
+      "result": "88.18498 Pound",
+      "createdAt": "2026-04-03T06:02:33.643Z",
+      "id": "Oz5YFWvRhz0"
+    },
+    {
+      "operation": "SUBTRACT",
+      "expression": "35 Feet  subtract  100 Inch",
+      "result": "26.66667 Feet",
+      "createdAt": "2026-04-03T06:15:18.863Z",
+      "id": "1KRutzgJDbU"
+    }
+  ],
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | QuantityMeasurement</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+
+            <!-- logo / brand -->
+            <div class="brand">
+                <span class="brand-icon">⚖️</span>
+                <h1 class="brand-name">QuantityApp</h1>
+            </div>
+
+            <h2 class="auth-title">Create Account</h2>
+            <p class="auth-subtitle">Join us to start measuring</p>
+
+            <!-- error / success banners -->
+            <div id="errorBanner" class="banner banner--error" role="alert" hidden>
+                <span id="errorText"></span>
+            </div>
+            <div id="successBanner" class="banner banner--success" role="alert" hidden>
+                <span id="successText"></span>
+            </div>
+
+            <!-- register form -->
+            <form id="registerForm" class="auth-form" novalidate>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    />
+                    <span class="field-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Min 6 characters"
+                            autocomplete="new-password"
+                            required
+                        />
+                        <button type="button" class="toggle-password" data-target="password">👁</button>
+                    </div>
+                    <span class="field-error" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Repeat your password"
+                            autocomplete="new-password"
+                            required
+                        />
+                        <button type="button" class="toggle-password" data-target="confirmPassword">👁</button>
+                    </div>
+                    <span class="field-error" id="confirmPasswordError"></span>
+                </div>
+
+                <!-- password strength bar -->
+                <div class="strength-wrapper">
+                    <div class="strength-bar">
+                        <div class="strength-fill" id="strengthFill"></div>
+                    </div>
+                    <span class="strength-label" id="strengthLabel"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                    <span class="btn-text">Create Account</span>
+                    <span class="btn-spinner" hidden>⏳</span>
+                </button>
+
+            </form>
+
+            <div class="auth-footer">
+                Already have an account?
+                <a href="index.html" class="link">Sign in</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
